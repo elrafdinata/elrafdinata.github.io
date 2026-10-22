@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhamad Rahel Alvizahri | Personal Portfolio</title>
+<meta name="description" content="Portofolio interaktif Muhamad Rahel Alvizahri: web development, proyek digital, game antariksa, dan Cosmic AI.">
+<meta property="og:title" content="Muhamad Rahel Alvizahri | Personal Portfolio">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050816;--bg2:#0B1026;--navy:#101A35;--blue:#4CC9F0;--pur:#8B5CF6;--pink:#EC4899;--cy:#67E8F9;--tx:#F8FAFC;--tx2:#94A3B8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;margin:0}.mono{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--cy);letter-spacing:.15em}
+#bg{position:fixed;inset:0;z-index:-2}
+.neb{position:fixed;inset:0;z-index:-1;background:radial-gradient(40% 40% at 20% 30%,#8B5CF633,transparent),radial-gradient(35% 35% at 80% 60%,#4CC9F022,transparent),radial-gradient(30% 30% at 60% 90%,#EC489922,transparent);animation:nb 24s ease-in-out infinite alternate}
+@keyframes nb{to{transform:scale(1.2) translate(2%,-3%);opacity:.7}}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 5vw;background:#050816aa;backdrop-filter:blur(14px);border-bottom:1px solid;border-image:linear-gradient(90deg,transparent,var(--pur),var(--blue),transparent) 1}
+.logo{width:38px;height:38px;display:grid;place-items:center;font:700 15px "Space Grotesk";border-radius:10px;color:#fff;text-decoration:none;background:linear-gradient(135deg,var(--cy),var(--blue) 45%,var(--pur));box-shadow:0 0 16px #4CC9F0aa,0 0 30px #8B5CF677;transform:rotate(45deg)}.logo span{color:#fff;text-shadow:0 1px 6px #0006}.logo span{transform:rotate(-45deg)}
+.links{display:flex;gap:6px}.links a{color:var(--tx2);text-decoration:none;font-size:14px;padding:6px 10px;position:relative;transition:.3s}
+.links a:after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--pur));transform:scaleX(0);transition:.3s}
+.links a:hover,.links a.on{color:var(--tx);text-shadow:0 0 12px var(--blue)}.links a:hover:after,.links a.on:after{transform:scaleX(1)}
+.nr{display:flex;gap:8px}.ib{background:none;border:1px solid #ffffff33;color:var(--tx);border-radius:10px;padding:8px 12px;cursor:pointer;min-height:40px}#hb{display:none}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,var(--blue),var(--pur),var(--pink))}
+section{padding:56px 6vw 8px;max-width:1200px;margin:auto}
+.g{background:linear-gradient(var(--bg2),var(--bg2)) padding-box,linear-gradient(135deg,var(--pur),var(--blue)) border-box;border:1px solid transparent;border-radius:18px;padding:22px;backdrop-filter:blur(8px);transition:transform .3s,box-shadow .3s;position:relative;--x:50%;--y:50%}
+.g:before{content:"";position:absolute;inset:0;border-radius:18px;background:radial-gradient(180px at var(--x) var(--y),#67E8F926,transparent);opacity:0;transition:.3s;pointer-events:none}
+.g:hover{transform:translateY(-6px);box-shadow:0 10px 40px #8B5CF640}.g:hover:before{opacity:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
+.btn{display:inline-block;text-decoration:none;color:var(--tx);border:0;cursor:pointer;font:600 14px Inter;padding:13px 22px;border-radius:12px;background:linear-gradient(135deg,#4f46e5,var(--pur));box-shadow:0 0 18px #8B5CF655;transition:.3s;min-height:44px}
+.btn:hover{box-shadow:0 0 30px var(--blue);transform:translateY(-2px)}.btn:active{transform:scale(.96)}.btn.o{background:transparent;border:1px solid var(--blue)}
+.gt{background:linear-gradient(90deg,var(--blue),var(--pur),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+#home{min-height:88vh;padding-top:90px;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:20px}
+#home h1{font-size:clamp(38px,6.5vw,84px);line-height:1.05;margin:10px 0 18px}#home p{color:var(--tx2);max-width:520px}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.pl{position:relative;width:min(380px,70vw);aspect-ratio:1;margin:auto;animation:fl 8s ease-in-out infinite}
+.pl i{position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle at 30% 28%,#c4b5fd,#8B5CF6 35%,#3b1d8f 70%,#0B1026);box-shadow:inset -30px -20px 50px #000a,0 0 70px #8B5CF655}
+.pl b{position:absolute;inset:6% -4%;top:34%;bottom:34%;border-radius:50%;border:6px solid #67E8F955;border-bottom-color:#EC489988;transform:rotateX(70deg) rotate(-12deg);animation:rg 14s linear infinite;box-shadow:0 0 20px #4CC9F044}
+@keyframes rg{to{transform:rotateX(70deg) rotate(348deg)}}@keyframes fl{50%{transform:translateY(-18px)}}
+.sc{position:absolute;bottom:18px;left:50%;width:22px;height:36px;border:2px solid var(--tx2);border-radius:12px}.sc:after{content:"";position:absolute;left:8px;top:6px;width:4px;height:7px;background:var(--cy);border-radius:2px;animation:sd 1.6s infinite}@keyframes sd{to{transform:translateY(12px);opacity:0}}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.tag{display:inline-block;font:12px "JetBrains Mono";padding:3px 9px;margin:3px 3px 0 0;border-radius:99px;background:#4CC9F01a;color:var(--cy)}
+.sub{color:var(--tx2)}h2{font-size:clamp(28px,4vw,44px);margin:4px 0}.sub{margin:4px 0}
+#gm{position:relative;max-width:760px;margin:16px auto 0}#cv{width:100%;aspect-ratio:4/3;background:#02040e;border-radius:14px;display:block;touch-action:none}
+.ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#050816cc;border-radius:14px;text-align:center;padding:16px}
+.hud{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font:12px "JetBrains Mono";color:var(--cy);margin-top:10px}
+#tc{display:none;justify-content:space-between;margin-top:10px;gap:10px}#tc div{display:flex;gap:8px;align-items:center}#tc button{width:56px;height:56px;font-size:20px;border-radius:50%;border:1px solid var(--blue);background:#0B1026;color:var(--tx)}
+@media(pointer:coarse){#tc{display:flex}}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--navy);border:1px solid var(--blue);padding:10px 18px;border-radius:10px;opacity:0;transition:.3s;z-index:90;pointer-events:none}#toast.s{opacity:1;transform:translateX(-50%)}
+#fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;width:58px;height:58px;border-radius:50%;border:2px solid var(--cy);background:linear-gradient(135deg,var(--blue),var(--pur));color:#fff;font-size:24px;cursor:pointer;animation:pu 2.5s infinite}
+@keyframes pu{50%{box-shadow:0 0 0 12px #67E8F90d,0 0 24px var(--blue)}}
+#chat{position:fixed;right:18px;bottom:90px;z-index:80;width:min(380px,calc(100vw - 36px));height:min(540px,70vh);display:none;flex-direction:column;background:#0B1026f2;border:1px solid var(--pur);border-radius:18px;overflow:hidden;backdrop-filter:blur(14px);transform-origin:bottom right}
+#chat.o{display:flex;animation:pp .3s}@keyframes pp{from{opacity:0;transform:scale(.85)}}
+#ch{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff1a}#ch small{color:var(--tx2);display:flex;align-items:center;gap:6px}#ch small:before{content:"";width:8px;height:8px;border-radius:50%;background:#4ade80}
+#msgs{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}.m{max-width:88%;padding:9px 13px;border-radius:14px;font-size:14px;white-space:pre-wrap;animation:pp .25s}.m.u{align-self:flex-end;background:linear-gradient(135deg,#4f46e5,var(--pur))}.m.a{background:var(--navy)}.m.e{background:#7f1d1d;font-size:13px}.m a{color:var(--cy)}
+.qq{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}.qq button{font:12px Inter;color:var(--tx);background:none;border:1px solid #4CC9F066;border-radius:99px;padding:5px 10px;cursor:pointer}.qq button:hover{background:#4CC9F022}
+#cf{display:flex;gap:8px;padding:10px;border-top:1px solid #ffffff1a}#ci{flex:1;background:var(--bg);border:1px solid #ffffff33;color:var(--tx);border-radius:10px;padding:10px;font:14px Inter;min-width:0}
+.dots span{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:var(--cy);animation:bk 1s infinite}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}@keyframes bk{50%{opacity:.2}}
+footer{margin-top:40px;text-align:center;padding:28px 6vw 90px;color:var(--tx2);border-top:1px solid;border-image:linear-gradient(90deg,transparent,var(--pur),transparent) 1}footer a{color:var(--cy);margin:0 8px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+@media(max-width:860px){.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#050816f5;padding:10px 5vw}.links.o{display:flex}#hb{display:block}#home{grid-template-columns:1fr;text-align:center;padding-top:100px}#home p{margin:auto}.row{justify-content:center}.pl{order:-1;width:min(240px,60vw)}.sc{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div id="prog"></div><canvas id="bg" aria-hidden="true"></canvas><div class="neb" aria-hidden="true"></div>
+<nav aria-label="Navigasi utama"><a class="logo" href="#home" aria-label="RA, ke atas"><span>RA</span></a>
+<div class="links" id="lk"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#game">Cosmic Game</a><a href="#github">GitHub</a><a href="#contact">Contact</a></div>
+<div class="nr"><button class="ib" id="nc" aria-label="Buka Cosmic AI">🤖 AI</button><button class="ib" id="hb" aria-label="Menu" aria-expanded="false">☰</button></div></nav>
+<main>
+<section id="home"><div><div class="mono">HELLO, WORLD.</div><h1 class="gt">MUHAMAD RAHEL ALVIZAHRI</h1><p>Menjelajahi ide, menciptakan pengalaman digital, dan mengubah imajinasi menjadi sesuatu yang nyata.</p>
+<div class="row"><a class="btn" href="#about">EXPLORE MY UNIVERSE</a><a class="btn o" href="#projects">VIEW MY PROJECTS</a><button class="btn o" data-chat>CHAT WITH AI</button></div></div>
+<div class="pl" aria-hidden="true"><i></i><b></b></div><div class="sc" aria-hidden="true"></div></section>
+<section id="about"><div class="rv"><div class="mono">THE PERSON BEHIND THE UNIVERSE</div><h2>ABOUT THE EXPLORER</h2><p class="sub" style="margin:-8px 0 14px">Every journey begins with curiosity.</p>
+<div class="g"><p id="abt"></p><div class="grid" style="margin-top:12px"><div><b>Nama</b><br><span class="sub" data-p="name"></span></div><div><b>Minat</b><br><span class="sub">Teknologi dan Web Development</span></div><div><b>Fokus belajar</b><br><span class="sub">Frontend, Backend, dan pengembangan aplikasi web</span></div><div><b>Prinsip</b><br><span class="sub">Konsistensi, tanggung jawab, adaptabilitas, kemauan terus belajar</span></div></div></div></div></section>
+<section id="skills"><div class="rv"><div class="mono">MY TECHNOLOGY GALAXY</div><h2>Skills</h2><p class="sub">Daftar awal yang dapat diedit, bukan klaim penguasaan profesional.</p><div class="grid" id="sk"></div></div></section>
+<section id="projects"><div class="rv"><div class="mono">MY DIGITAL MISSIONS</div><h2>PROJECTS FROM MY UNIVERSE</h2><p class="sub">Setiap proyek adalah kesempatan untuk mengeksplorasi ide, mempelajari teknologi, dan membangun sesuatu yang bermanfaat.</p><div class="grid" id="pj"></div></div></section>
+<section id="game"><div class="rv"><div class="mono">THE UNIVERSE IS YOUR PLAYGROUND.</div><h2>COSMIC SURVIVOR</h2><p class="sub">Masuki arena kosmik, kendalikan pesawatmu, hindari asteroid, hancurkan musuh, dan bertahan selama mungkin.</p>
+<div id="gm"><canvas id="cv" width="640" height="480" aria-label="Game Cosmic Survivor"></canvas>
+<div class="ov" id="ovl"><h3 class="gt" style="font-size:32px">COSMIC SURVIVOR</h3><p id="ovt" class="sub">READY TO EXPLORE THE UNKNOWN?</p><div class="row" style="margin:0;justify-content:center"><button class="btn" id="st">START MISSION</button><button class="btn o" id="hw">HOW TO PLAY</button></div><p id="hwt" class="sub" style="display:none;font-size:13px">WASD / Panah: gerak · Space: tembak · Esc: jeda. Di mobile gunakan tombol layar. Tembak musuh dan asteroid, hindari tabrakan.</p></div></div>
+<div class="hud"><span>Skor: <b id="sS">0</b></span><span>High Score: <b id="sH">0</b></span><span>Nyawa: <b id="sL">3</b></span><span>Musuh hancur: <b id="sE">0</b></span><span>Waktu: <b id="sT">0</b>s</span><button class="ib" id="ps" style="min-height:30px;padding:2px 10px">Pause</button></div>
+<div id="tc"><div><button data-k="ArrowLeft" aria-label="Kiri">◀</button><button data-k="ArrowUp" aria-label="Atas">▲</button><button data-k="ArrowDown" aria-label="Bawah">▼</button><button data-k="ArrowRight" aria-label="Kanan">▶</button></div><button data-k=" " aria-label="Tembak" style="width:72px;height:72px">🔥</button></div>
+<p class="sub" style="text-align:center;font-size:13px">High score tersimpan di browser dan perangkat kamu (localStorage).</p></div></section>
+<section id="github"><div class="rv"><div class="mono">MY CODE UNIVERSE</div><h2>GitHub</h2>
+<div class="g" style="margin-top:14px"><h3>@<span data-p="gh"></span></h3><p class="sub" id="ghd">Memuat data publik dari GitHub API…</p><a class="btn" id="ghb" target="_blank" rel="noopener noreferrer">Explore My GitHub</a></div><div class="grid" id="rp"></div></div></section>
+<section id="contact"><div class="rv"><div class="mono">ESTABLISH CONNECTION</div><h2>LET'S CONNECT ACROSS THE UNIVERSE</h2><p class="sub">Punya ide, pertanyaan, proyek, atau peluang kolaborasi? Mari terhubung dan membangun sesuatu yang bermanfaat.</p><div class="grid" id="ct"></div></div></section>
+</main>
+<footer><p>Made with curiosity by Muhamad Rahel Alvizahri.<br>Exploring the universe, one idea at a time.</p><p id="fl"></p><small>© <span id="yr"></span></small></footer>
+<button id="fab" aria-label="Buka Cosmic AI">✦</button>
+<div id="chat" role="dialog" aria-label="COSMIC AI"><div id="ch"><div><b>COSMIC AI</b><br><small>Online</small></div><div><button class="ib" id="nw" aria-label="Percakapan baru">⟳</button> <button class="ib" id="cl" aria-label="Tutup">✕</button></div></div>
+<div id="msgs" aria-live="polite"></div><div class="qq" id="qq"></div>
+<div id="cf"><input id="ci" maxlength="500" placeholder="Tanya sesuatu…" aria-label="Pesan"><button class="btn" id="sd" style="padding:8px 16px" disabled>Kirim</button></div></div>
+<div id="toast" role="status"></div>
+<script>
+const P={name:"Muhamad Rahel Alvizahri",email:"elrafdinata@gmail.com",gh:"elrafdinata",ghUrl:"https://github.com/elrafdinata",ig:"raclraf",igUrl:"https://www.instagram.com/raclraf/",phone:"08987792323",wa:"https://wa.me/628987792323"};
+const SK=[["Frontend",["HTML","CSS","JavaScript","Responsive Web Design"]],["Backend",["PHP","Laravel"]],["Database",["MySQL"]]];
+const PJ=[{t:"Warehouse Management System",d:"Perancangan sistem informasi Warehouse Management berbasis web untuk membantu pengelolaan gudang bahan baku, pencatatan persediaan, penerimaan barang, pengeluaran barang, dan alur persetujuan.",tech:["Laravel","PHP","MySQL","HTML","CSS","JavaScript"],s:"Academic Project — System Design"},{t:"Cosmic Personal Portfolio",d:"Website portofolio interaktif dengan tema antariksa, animasi kosmik, integrasi GitHub, dan game arcade yang dapat dimainkan langsung oleh pengunjung.",tech:["HTML","CSS","JavaScript","Canvas 2D"],s:"In Development"}];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("s");setTimeout(()=>t.classList.remove("s"),2200)};
+$("#abt").textContent="Saya "+P.name+". Saya tertarik pada teknologi, pengembangan website, dan pembuatan proyek digital yang bermanfaat. Saya senang mengeksplorasi ide, mempelajari hal baru, dan mengembangkan solusi melalui proses yang kreatif dan terstruktur.";
+$$("[data-p]").forEach(e=>e.textContent=P[e.dataset.p]);$("#yr").textContent=new Date().getFullYear();
+$("#sk").innerHTML=SK.map(([g,l])=>`<div class="g"><h3>${g}</h3><p>${l.map(x=>`<span class="tag">${x}</span>`).join("")}</p></div>`).join("");
+$("#pj").innerHTML=PJ.map(p=>`<article class="g"><div class="mono">${esc(p.s)}</div><h3 style="margin:8px 0">${esc(p.t)}</h3><p class="sub">${esc(p.d)}</p><p>${p.tech.map(x=>`<span class="tag">${x}</span>`).join("")}</p>${p.demo?`<a class="btn" href="${p.demo}" target="_blank" rel="noopener noreferrer">Live Demo</a> `:""}${p.src?`<a class="btn o" href="${p.src}" target="_blank" rel="noopener noreferrer">Source Code</a>`:""}</article>`).join("");
+const C=[["✉️","Email",P.email,`mailto:${P.email}?subject=${encodeURIComponent("Contact from Portfolio")}`,P.email],["💬","WhatsApp",P.phone,P.wa+"?text="+encodeURIComponent("Halo Rahel, saya menghubungi kamu melalui website portofolio."),P.phone],["📸","Instagram","@"+P.ig,P.igUrl],["🐙","GitHub","@"+P.gh,P.ghUrl]];
+$("#ct").innerHTML=C.map((c,i)=>`<div class="g"><div style="font-size:28px">${c[0]}</div><h3>${c[1]}</h3><p class="sub">${esc(c[2])}</p><a class="btn" href="${c[3]}" ${c[3].startsWith("http")?'target="_blank" rel="noopener noreferrer"':""}>Buka</a>${c[4]?` <button class="btn o" data-cp="${esc(c[4])}">Salin</button>`:""}</div>`).join("");
+$("#fl").innerHTML=[["GitHub",P.ghUrl],["Instagram",P.igUrl],["Email","mailto:"+P.email],["WhatsApp",P.wa]].map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${n}</a>`).join("");
+$("#ghb").href=P.ghUrl;
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-cp]");if(b){try{await navigator.clipboard.writeText(b.dataset.cp);toast("Berhasil disalin")}catch{toast("Gagal menyalin, salin manual: "+b.dataset.cp)}}});
+// GitHub
+(async()=>{const d=$("#ghd");try{const c=new AbortController();setTimeout(()=>c.abort(),8000);
+const u=await fetch(`https://api.github.com/users/${P.gh}`,{signal:c.signal});if(u.status==404){d.textContent="Profil GitHub tidak ditemukan.";return}if(u.status==403||u.status==429){d.textContent="Batas permintaan GitHub API tercapai. Coba lagi nanti.";return}if(!u.ok)throw 0;
+const j=await u.json();d.textContent=(j.bio||"Bio belum dicantumkan.")+` · ${j.public_repos} repositori publik`;
+const r=await fetch(`https://api.github.com/users/${P.gh}/repos?sort=updated&per_page=6`);if(!r.ok)throw 0;const L=await r.json();
+$("#rp").innerHTML=L.length?L.map(x=>`<div class="g"><h3>${esc(x.name)}</h3><p class="sub">${esc(x.description||"Deskripsi belum tersedia.")}</p><p><span class="tag">${esc(x.language||"—")}</span><span class="tag">★ ${x.stargazers_count}</span><span class="tag">⑂ ${x.forks_count}</span></p><a class="btn o" href="${esc(x.html_url)}" target="_blank" rel="noopener noreferrer">View Repository</a></div>`).join(""):'<p class="sub">Belum ada repositori publik.</p>'}catch{d.textContent="Data GitHub tidak dapat dimuat saat ini (API gagal atau diblokir lingkungan hosting). Kamu tetap bisa membuka profilnya lewat tombol di bawah."}})();
+// UI
+const nav=$("#lk");$("#hb").onclick=()=>{const o=nav.classList.toggle("o");$("#hb").setAttribute("aria-expanded",o)};nav.onclick=e=>e.target.tagName=="A"&&nav.classList.remove("o");
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")),{threshold:.12});$$(".rv").forEach(e=>io.observe(e));
+const so=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&$$(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+e.target.id))),{rootMargin:"-45% 0px -50% 0px"});$$("section").forEach(s=>so.observe(s));
+addEventListener("scroll",()=>{$("#prog").style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+"%"},{passive:true});
+document.addEventListener("pointermove",e=>{const g=e.target.closest(".g");if(g){const r=g.getBoundingClientRect();g.style.setProperty("--x",e.clientX-r.left+"px");g.style.setProperty("--y",e.clientY-r.top+"px")}});
+// Starfield
+const bg=$("#bg"),bx=bg.getContext("2d"),RM=matchMedia("(prefers-reduced-motion:reduce)").matches;let W,H,S=[],mx=0,my=0,sh=null;
+function rs(){W=bg.width=innerWidth;H=bg.height=innerHeight;S=Array.from({length:W<700?90:170},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*2+.3,t:Math.random()*6}))}rs();addEventListener("resize",rs);
+addEventListener("pointermove",e=>{mx=(e.clientX/innerWidth-.5);my=(e.clientY/innerHeight-.5)});
+(function f(){bx.clearRect(0,0,W,H);for(const s of S){s.y+=s.z*.08;s.t+=.03;if(s.y>H)s.y=0;bx.globalAlpha=.4+.6*Math.abs(Math.sin(s.t));bx.fillStyle=s.z>1.6?"#67E8F9":"#F8FAFC";bx.fillRect(s.x-mx*s.z*14,s.y-my*s.z*14,s.z,s.z)}
+if(!RM){if(!sh&&Math.random()<.002)sh={x:Math.random()*W,y:0,l:0};if(sh){bx.globalAlpha=1;bx.strokeStyle="#67E8F9";bx.beginPath();bx.moveTo(sh.x,sh.y);bx.lineTo(sh.x-60,sh.y-30);bx.stroke();sh.x+=10;sh.y+=5;if(sh.y>H)sh=null}}
+requestAnimationFrame(f)})();
+// GAME
+(()=>{const cv=$("#cv"),g=cv.getContext("2d"),Wd=640,Hd=480,K={};let run=0,pause=0,raf,st,hs=+(()=>{try{return localStorage.getItem("cs_hi")}catch{return 0}})()||0;$("#sH").textContent=hs;
+let pl,la,as,en,pa,sc,lv,kl,t0,lt,spA,spE,lastShot,shake,inv,bgS=Array.from({length:60},()=>({x:Math.random()*Wd,y:Math.random()*Hd,z:Math.random()*2+.5}));
+function init(){pl={x:Wd/2,y:Hd-60,r:14};la=[];as=[];en=[];pa=[];sc=0;lv=3;kl=0;t0=performance.now();lt=t0;spA=0;spE=0;lastShot=0;shake=0;inv=0}
+function boom(x,y,c){for(let i=0;i<18;i++){const a=Math.random()*6.28,v=Math.random()*3+1;pa.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:30,c})}shake=6}
+const hit=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)<a.r+b.r;
+function hud(){$("#sS").textContent=sc;$("#sL").textContent=lv;$("#sE").textContent=kl;$("#sT").textContent=Math.floor((performance.now()-t0)/1000)}
+function over(){run=0;cancelAnimationFrame(raf);if(sc>hs){hs=sc;try{localStorage.setItem("cs_hi",hs)}catch{}$("#sH").textContent=hs}
+$("#ovt").textContent=`GAME OVER · Skor ${sc}`;$("#st").textContent="RESTART";$("#hwt").style.display="none";$("#ovl").style.display="flex"}
+function loop(now){if(!run||pause)return;const dt=Math.min((now-lt)/16.7,3);lt=now;const lvl=1+Math.floor((now-t0)/15000),sp=3.4*dt;
+if(K.w||K.arrowup)pl.y-=sp;if(K.s||K.arrowdown)pl.y+=sp;if(K.a||K.arrowleft)pl.x-=sp;if(K.d||K.arrowright)pl.x+=sp;pl.x=Math.max(16,Math.min(Wd-16,pl.x));pl.y=Math.max(16,Math.min(Hd-16,pl.y));
+if(K[" "]&&now-lastShot>220){la.push({x:pl.x,y:pl.y-16,r:3});lastShot=now}
+if((spA-=dt)<=0){const r=Math.random()*18+10;as.push({x:Math.random()*Wd,y:-20,r,v:(Math.random()*1.5+1+lvl*.3)});spA=Math.max(18,60-lvl*5)}
+if((spE-=dt)<=0){en.push({x:Math.random()*Wd,y:-20,r:15,v:1+lvl*.2,p:Math.random()*6});spE=Math.max(50,150-lvl*10)}
+la.forEach(l=>l.y-=7*dt);la=la.filter(l=>l.y>-10);as.forEach(a=>a.y+=a.v*dt);en.forEach(e=>{e.y+=e.v*dt;e.p+=.05*dt;e.x+=Math.sin(e.p)*1.6*dt});
+for(const l of la)for(const a of as)if(!l.d&&!a.d&&hit(l,a)){l.d=a.d=1;sc+=10;boom(a.x,a.y,"#a78bfa")}
+for(const l of la)for(const e of en)if(!l.d&&!e.d&&hit(l,e)){l.d=e.d=1;sc+=30;kl++;boom(e.x,e.y,"#EC4899")}
+inv-=dt;if(inv<=0)for(const o of[...as,...en])if(!o.d&&hit(pl,o)){o.d=1;lv--;inv=90;boom(pl.x,pl.y,"#67E8F9");if(lv<=0){hud();return over()}}
+la=la.filter(l=>!l.d);as=as.filter(a=>!a.d&&a.y<Hd+40);en=en.filter(e=>!e.d&&e.y<Hd+40);pa.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.l--});pa=pa.filter(p=>p.l>0);
+shake*=.85;g.save();g.clearRect(0,0,Wd,Hd);g.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);
+g.fillStyle="#02040e";g.fillRect(-10,-10,Wd+20,Hd+20);g.fillStyle="#fff";bgS.forEach(s=>{s.y=(s.y+s.z*.6*dt)%Hd;g.globalAlpha=.3+s.z/3;g.fillRect(s.x,s.y,s.z,s.z)});g.globalAlpha=1;
+g.shadowBlur=12;g.shadowColor="#67E8F9";g.fillStyle="#67E8F9";la.forEach(l=>g.fillRect(l.x-1.5,l.y,3,12));
+g.shadowColor="#8B5CF6";g.fillStyle="#334155";g.strokeStyle="#8B5CF6";as.forEach(a=>{g.beginPath();g.arc(a.x,a.y,a.r,0,6.28);g.fill();g.stroke()});
+g.shadowColor="#EC4899";g.fillStyle="#EC4899";en.forEach(e=>{g.beginPath();g.ellipse(e.x,e.y,e.r,e.r*.6,0,0,6.28);g.fill();g.fillStyle="#fff";g.fillRect(e.x-4,e.y-3,3,3);g.fillRect(e.x+2,e.y-3,3,3);g.fillStyle="#EC4899"});
+if(inv<=0||Math.floor(inv/5)%2){g.shadowColor="#4CC9F0";const gr=g.createLinearGradient(0,pl.y-16,0,pl.y+14);gr.addColorStop(0,"#67E8F9");gr.addColorStop(1,"#8B5CF6");g.fillStyle=gr;g.beginPath();g.moveTo(pl.x,pl.y-18);g.lineTo(pl.x+14,pl.y+14);g.lineTo(pl.x,pl.y+7);g.lineTo(pl.x-14,pl.y+14);g.closePath();g.fill()}
+g.shadowBlur=0;pa.forEach(p=>{g.globalAlpha=p.l/30;g.fillStyle=p.c;g.fillRect(p.x,p.y,3,3)});g.restore();hud();raf=requestAnimationFrame(loop)}
+function start(){init();run=1;pause=0;$("#ovl").style.display="none";$("#ps").textContent="Pause";lt=performance.now();raf=requestAnimationFrame(loop)}
+function tp(){if(!run)return;pause=!pause;$("#ps").textContent=pause?"Resume":"Pause";if(pause){$("#ovt").textContent="PAUSED";$("#st").textContent="RESUME";$("#st").dataset.r=1;$("#ovl").style.display="flex"}else{$("#ovl").style.display="none";lt=performance.now();raf=requestAnimationFrame(loop)}}
+$("#st").onclick=e=>{if(run&&pause){tp()}else start()};$("#ps").onclick=tp;$("#hw").onclick=()=>$("#hwt").style.display="block";
+const gk=new Set(["w","a","s","d","arrowup","arrowdown","arrowleft","arrowright"," "]);
+addEventListener("keydown",e=>{if(!run)return;if(e.key=="Escape")return tp();const k=e.key.toLowerCase();if(gk.has(k)&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){K[k]=1;e.preventDefault()}});addEventListener("keyup",e=>K[e.key.toLowerCase()]=0);
+$$("#tc [data-k]").forEach(b=>{const k=b.dataset.k.toLowerCase();b.addEventListener("pointerdown",e=>{e.preventDefault();K[k]=1});["pointerup","pointerleave","pointercancel"].forEach(ev=>b.addEventListener(ev,()=>K[k]=0))});
+new IntersectionObserver(e=>{if(!e[0].isIntersecting&&run&&!pause)tp()},{threshold:.1}).observe(cv)})();
+// CHATBOT
+const SYS=`Kamu adalah COSMIC AI, asisten virtual di website portofolio Muhamad Rahel Alvizahri. Bantu pengunjung menjelajahi website, memahami portofolio, menemukan proyek, mendapatkan tautan kontak, dan menjawab pertanyaan umum secara bermanfaat.
+DATA: Pemilik: ${P.name}. Minat: Web Development (fokus Frontend, Backend, aplikasi web). Teknologi: HTML, CSS, JavaScript, Responsive Web Design, PHP, Laravel, MySQL. Prinsip: konsistensi, tanggung jawab, adaptabilitas, kemauan belajar. GitHub: ${P.ghUrl} | Instagram: ${P.igUrl} | Email: ${P.email} | WhatsApp: ${P.wa}.
+PROYEK: 1) ${PJ[0].t} (${PJ[0].s}): ${PJ[0].d} Ini perancangan sistem, jangan klaim sudah diimplementasikan. 2) ${PJ[1].t} (${PJ[1].s}): ${PJ[1].d}
+GAME Cosmic Survivor: WASD/panah gerak, Space tembak, Esc jeda; di mobile pakai tombol layar; high score tersimpan di localStorage. Bagian website: Home, About, Skills, Projects, Cosmic Game, GitHub, Contact.
+ATURAN: Ramah, jelas, natural. Balas dalam bahasa pengunjung (Indonesia/Inggris). Info pemilik hanya dari data di atas; jangan mengarang umur, lokasi, pendidikan, pengalaman, prestasi. Jika tidak ada, katakan belum dicantumkan. Pertanyaan umum dan teknis boleh dijawab dengan langkah jelas. Jangan mengaku menjalankan kode, mengirim email, atau punya akses internet. Jangan beri tautan rekaan. Kamu asisten, bukan Rahel.`;
+let hist=[],busy=0,smp;const M=$("#msgs");
+const add=(c,t,html)=>{const d=document.createElement("div");d.className="m "+c;html?d.innerHTML=t:d.textContent=t;M.appendChild(d);M.scrollTop=M.scrollHeight;return d};
+const lk=t=>esc(t).replace(/(https?:\/\/[^\s<)]+)/g,'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>');
+function reset(){hist=[];M.innerHTML="";add("a","Halo! Aku COSMIC AI. Your intelligent companion for exploring this digital universe. Mau tahu apa?")}reset();
+const Q=[["Tentang Rahel","Siapa Muhamad Rahel Alvizahri?"],["Lihat Proyek","Apa saja proyek yang ditampilkan?"],["Buka GitHub","Berikan tautan GitHub-nya"],["Cara Memainkan Game","Bagaimana cara memainkan game Cosmic Survivor?"],["Hubungi Rahel","Bagaimana cara menghubungi Rahel?"],["Tanya Hal Lain","Aku ingin bertanya hal umum, bisa bantu?"]];
+$("#qq").innerHTML=Q.map((q,i)=>`<button data-q="${i}">${q[0]}</button>`).join("");$("#qq").onclick=e=>{const b=e.target.closest("[data-q]");if(b)send(Q[b.dataset.q][1])};
+const op=v=>{$("#chat").classList.toggle("o",v);if(v)$("#ci").focus()};
+["#fab","#nc"].forEach(s=>$(s).onclick=()=>op(!$("#chat").classList.contains("o")));$$("[data-chat]").forEach(b=>b.onclick=()=>op(1));$("#cl").onclick=()=>op(0);$("#nw").onclick=reset;
+$("#ci").oninput=()=>$("#sd").disabled=!$("#ci").value.trim()||busy;addEventListener("keydown",e=>e.key=="Escape"&&$("#chat").classList.contains("o")&&op(0));
+$("#cf").onsubmit=null;$("#sd").onclick=()=>send($("#ci").value);$("#ci").onkeydown=e=>{if(e.key=="Enter"&&!e.shiftKey){e.preventDefault();$("#sd").disabled||send($("#ci").value)}};
+async function send(txt){txt=(txt||"").trim().slice(0,500);if(!txt||busy)return;busy=1;$("#ci").value="";$("#sd").disabled=true;add("u",txt);hist.push({role:"user",content:txt});
+const th=add("a",'<span class="dots"><span></span><span></span><span></span></span>',1);
+try{smp=smp||await claude.use("sample");if(!smp)throw{code:"na"};
+const h=hist.slice(-10);const input=[{role:"user",content:SYS+"\n\n--- Percakapan dimulai ---\n"+h.slice(0,-1).map(m=>(m.role=="user"?"Pengunjung: ":"COSMIC AI: ")+m.content).join("\n")+"\nPengunjung: "+txt+"\n\nBalas sebagai COSMIC AI."}];
+const r=await smp(input,{cache:false,modelTier:"quick",onText:({text})=>{th.innerHTML=lk(text);M.scrollTop=M.scrollHeight}});
+th.innerHTML=lk(r.text);hist.push({role:"assistant",content:r.text})}
+catch(e){hist.pop();th.className="m e";th.textContent=e&&e.code=="na"?"Cosmic AI belum aktif di tampilan ini: fitur AI memerlukan izin runtime atau backend /api/chat yang terkonfigurasi.":e&&e.code=="not_granted"?"Izin untuk AI ditolak. Muat ulang halaman dan izinkan agar chatbot dapat dipakai.":e&&e.code=="rate_limited"?"Terlalu banyak permintaan. Coba lagi sebentar lagi.":"Maaf, terjadi kesalahan saat menghubungi AI. Coba lagi."}
+busy=0;$("#sd").disabled=!$("#ci").value.trim()}
+</script></body></html>
