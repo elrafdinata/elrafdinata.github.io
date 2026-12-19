@@ -1,17 +1,17 @@
-# Cosmic Portfolio — Muhamad Rahel Alvizahri
+# Portofolio — Muhamad Rahel Alvizahri
 
-Website portofolio statis (HTML/CSS/JS, tanpa build step).
+Website statis (HTML/CSS/JS, tanpa build step). Live: https://elrafdinata.github.io
 
-## Menjalankan lokal
-Buka `index.html` di browser, atau jalankan `python3 -m http.server 8000` lalu buka http://localhost:8000.
+## Memperbarui konten
+Semua data ada di bagian `<script>` pada `index.html`:
+- `P` profil dan kontak · `SK` skill · `PJ` proyek · `EX` pendidikan dan pengalaman · `FAQ` jawaban chatbot.
+Tambah proyek: salin satu objek di `PJ`, ubah isinya, simpan.
 
-## Deploy lewat GitHub Pages
-1. Push folder ini ke repositori GitHub.
-2. Settings → Pages → Source: branch `main`, folder `/ (root)`.
+## Mengganti CV
+Timpa `assets/CV-Muhamad-Rahel-Alvizahri.pdf` dengan nama file yang sama, lalu commit dan push.
+
+## Deploy (GitHub Pages)
+Repo `elrafdinata.github.io`, branch `main`, folder root. Setiap push otomatis tayang dalam 1–2 menit.
 
 ## Catatan
-- Data profil, skills, dan proyek ada di bagian `<script>` (objek `P`, `SK`, `PJ`).
-- Data GitHub diambil dari GitHub API publik; jika gagal, tombol profil tetap tampil.
-- Chatbot Cosmic AI saat ini memakai fitur khusus claude.ai dan TIDAK berfungsi di luar itu.
-  Agar aktif di hosting sendiri, perlu backend (mis. Node/Express `POST /api/chat`) yang menyimpan API key
-  di environment variable, lalu ganti fungsi `send()` agar memanggil endpoint tersebut.
+Chatbot Cosmic AI adalah asisten FAQ statis (tanpa server dan tanpa biaya).
