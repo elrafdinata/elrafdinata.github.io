@@ -17,3 +17,6 @@ Link CV: https://elrafdinata.github.io/CV-Muhamad-Rahel-Alvizahri.pdf
 ## Tips
 - Perbarui status proyek setelah ada perubahan nyata; jangan menulis fitur yang belum dibuat.
 - Tambahkan screenshot 1–3 per proyek di README tiap repo.
+
+## Repo privat atau publik
+Di `index.html` ada `const PRIV=[...]`. Repo yang namanya ada di daftar itu menampilkan "Repo privat" (bukan tombol Source Code). Setelah repo dijadikan Public (Settings → Danger Zone → Change visibility), hapus namanya dari daftar.
